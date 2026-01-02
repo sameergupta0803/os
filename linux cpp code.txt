@@ -1,0 +1,9 @@
+//checking the version of g++
+g++ --version 
+
+//installation of g++
+sudo apt install build-essential
+
+//execution
+g++ hello.cpp -o hello
+./hello
